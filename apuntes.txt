@@ -1,0 +1,32 @@
+//hacer carpeta
+//npm init -y
+//nmp i
+//nmp i typescript --save-dev
+//npx tsc --init
+//independencia libreraria que va a necesitar para produccio
+/dependencia
+
+npm i axios para peticiones
+npm i bcrypt para encriptar
+npm i body-parser middlware
+npm i cors
+npm i express para ridereccionar
+npm i jsonwebtoken 
+npm i md5 hashear
+npm i mysql conecta a la bd
+npm i mysql2 decora, todos los servicios 
+npm i uuid identidicadores unicos universales
+
+
+
+dev dependencies
+npm i --save-dev @types/bcrypt
+npm i --save-dev @types/cors
+npm i --save-dev @types/express
+npm i --save-dev @types/jsonwebtoken
+npm i --save-dev @types/node
+npm i --save-dev @types/uuid
+
+ tsc -w
+ node dist
+ nodemon dist 
